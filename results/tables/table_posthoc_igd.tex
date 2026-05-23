@@ -1,0 +1,16 @@
+\begin{table}[htbp!]
+\centering
+\caption{Post-hoc Holm comparison against the best-ranking algorithm for the IGD metric. Rejection of $H_0$ at the 5\% level means the algorithm's average rank is significantly worse than the best.}
+\label{tab:posthoc_igd}
+\begin{tabular}{lccc}
+\toprule
+Algorithm & Average Rank & $p_{\text{Holm}}$ & Reject $H_0$ \\
+\midrule
+MODE & 1.625 & --- & --- \\
+NSGA-II & 2.375 & 0.3428 & No \\
+WCSM & 3.000 & 0.164 & No \\
+Moment-SOS & 3.375 & 0.08057 & No \\
+MOEA/D & 4.625 & 0.0005912 & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

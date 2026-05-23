@@ -1,0 +1,16 @@
+\begin{table}[htbp!]
+\centering
+\caption{Post-hoc Holm comparison against the best-ranking algorithm for the HV metric. Rejection of $H_0$ at the 5\% level means the algorithm's average rank is significantly worse than the best.}
+\label{tab:posthoc_hv}
+\begin{tabular}{lccc}
+\toprule
+Algorithm & Average Rank & $p_{\text{Holm}}$ & Reject $H_0$ \\
+\midrule
+MODE & 1.750 & --- & --- \\
+NSGA-II & 2.500 & 0.4118 & No \\
+WCSM & 2.750 & 0.4118 & No \\
+Moment-SOS & 3.375 & 0.1195 & No \\
+MOEA/D & 4.625 & 0.001105 & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

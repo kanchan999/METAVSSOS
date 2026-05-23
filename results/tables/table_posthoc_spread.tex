@@ -1,0 +1,16 @@
+\begin{table}[htbp!]
+\centering
+\caption{Post-hoc Holm comparison against the best-ranking algorithm for the SPREAD metric. Rejection of $H_0$ at the 5\% level means the algorithm's average rank is significantly worse than the best.}
+\label{tab:posthoc_spread}
+\begin{tabular}{lccc}
+\toprule
+Algorithm & Average Rank & $p_{\text{Holm}}$ & Reject $H_0$ \\
+\midrule
+MODE & 2.000 & --- & --- \\
+NSGA-II & 2.500 & 0.5368 & No \\
+WCSM & 2.875 & 0.5368 & No \\
+Moment-SOS & 3.125 & 0.4642 & No \\
+MOEA/D & 4.500 & 0.006262 & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

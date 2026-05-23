@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+*.egg-info/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups from in-place edits
+*.backup
+*.backup2
+*.bak
+*.orig
+
+# MATLAB
+*.asv
+*.m~
+
+# MOSEK license — must NEVER be committed
+mosek.lic
+*.lic
+
+# Local-only data
+local/
+tmp/
+scratch/

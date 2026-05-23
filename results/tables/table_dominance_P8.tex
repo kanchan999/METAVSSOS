@@ -1,0 +1,18 @@
+\begin{table}[htbp!]
+\centering
+\caption{Inter-algorithm dominance (\%) on Problem P8. Entry $(A, B)$ is the percentage of $B$'s solutions dominated by at least one of $A$'s.}
+\label{tab:dom_p8}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+$A \downarrow$  / $B \rightarrow$ & WCSM & PSSM & Moment-SOS & NSGA-II & MODE & MOEA/D \\
+\midrule
+WCSM & --- & 76.0 & 0.0 & 10.1 & 7.1 & 7.2 \\
+PSSM & 2.0 & --- & 2.0 & 0.7 & 0.6 & 0.7 \\
+Moment-SOS & 0.0 & 76.0 & --- & 10.1 & 7.1 & 7.1 \\
+NSGA-II & 0.0 & 0.0 & 0.0 & --- & 16.5 & 10.9 \\
+MODE & 0.0 & 0.0 & 0.0 & 46.0 & --- & 18.3 \\
+MOEA/D & 0.0 & 0.0 & 0.0 & 40.0 & 30.7 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
